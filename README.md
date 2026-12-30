@@ -1,92 +1,55 @@
-<div align="center">
+<p align="center">
+  <img src="docs/images/banner.webp" alt="Data Science Labs: eight experiments in Python, from collecting data to clustering it. Behind the title, height plotted against weight with a fitted line." width="100%">
+</p>
 
-# Data Science Laboratory – Semester 3
+My notebooks for the Data Science Laboratory course, Semester 3 of B.Tech CSE at RV University. Each folder has the notebook, its data, the figures and a short write-up of what came out.
 
-**Francis Reuben R** · USN `1RUA25CSE0168` · Section G
-
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-
-</div>
-
----
-
-Lab assignments for the **Data Science Laboratory** course (Semester 3, B.Tech CSE). Hands-on work in Python covering data collection, preprocessing, statistical analysis, and machine learning.
-
-This repository currently publishes Experiment 1 (Data Collection), Experiment 2 (wrangling of a placement table and the Automobile dataset), Lab 03 (descriptive statistics on the student survey and gym membership tables), Lab 04 (one-sample Z-tests and t-tests), Lab 04b (probability distributions), Lab 05 (linear regression for height-weight and food delivery time), Lab 06 (logistic regression for insurance purchase, gender, and employee retention), Lab 07 (K nearest neighbours on iris and handwritten digits), and Lab 08 (K-Means clustering on income and the wine measurements).
-
----
-
-## Student
-
-| Field | Value |
-|---|---|
-| Name | Francis Reuben R |
-| USN | 1RUA25CSE0168 |
-| Section | G |
-| Programme | B.Tech Computer Science and Engineering |
-| Course | Data Science Laboratory |
-| Semester | 3 |
-
----
+**Francis Reuben R** · 1RUA25CSE0168 · Section G
 
 ## Experiments
 
-| Lab | Topic | Folder |
+| Lab | Topic | What it covers |
 |---|---|---|
-| 01 | Data Collection (Open-Meteo weather and air quality APIs, bookstore web scraping) | [`Semester-3/Labs-Semester-3/Lab 01`](Semester-3/Labs-Semester-3/Lab%2001) |
-| 02 | Data Wrangling and Transformation | [`Semester-3/Labs-Semester-3/Exp 2`](Semester-3/Labs-Semester-3/Exp%202) |
-| 02a | Student placement table (missing values, scaling, outliers, encoding) | [`Semester-3/Labs-Semester-3/Exp 2/Exp 2a`](Semester-3/Labs-Semester-3/Exp%202/Exp%202a) |
-| 02b | Automobile / Auto MPG cleaning and transformation | [`Semester-3/Labs-Semester-3/Exp 2/Exp 2b`](Semester-3/Labs-Semester-3/Exp%202/Exp%202b) |
-| 03 | Descriptive statistics and visualization (student survey, gym membership) | [`Semester-3/Labs-Semester-3/Lab 03`](Semester-3/Labs-Semester-3/Lab%2003) |
-| 04 | Hypothesis testing: one-sample Z-test and t-test (left, right, two-tailed) | [`Semester-3/Labs-Semester-3/Lab 04`](Semester-3/Labs-Semester-3/Lab%2004) |
-| 04b | Probability distributions (Bernoulli, Binomial, Poisson, Normal, Uniform) | [`Semester-3/Labs-Semester-3/Lab 04b`](Semester-3/Labs-Semester-3/Lab%2004b) |
-| 05 | Linear regression: height to weight, gradient descent, and food delivery time | [`Semester-3/Labs-Semester-3/Lab 05`](Semester-3/Labs-Semester-3/Lab%2005) |
-| 06 | Logistic regression: insurance purchase, gender, and employee retention | [`Semester-3/Labs-Semester-3/Lab 06`](Semester-3/Labs-Semester-3/Lab%2006) |
-| 07 | KNN classification: iris species and handwritten digits | [`Semester-3/Labs-Semester-3/Lab 07`](Semester-3/Labs-Semester-3/Lab%2007) |
-| 08 | K-Means clustering: income and the wine measurements | [`Semester-3/Labs-Semester-3/Lab 08`](Semester-3/Labs-Semester-3/Lab%2008) |
+| **1** | [Data collection](Semester-3/Labs-Semester-3/Lab%2001) | Weather and air quality from the Open-Meteo APIs, and a bookstore scraped page by page |
+| **2a** | [Data wrangling](Semester-3/Labs-Semester-3/Exp%202/Exp%202a) | A placement table: missing values, scaling, outliers and encoding |
+| **2b** | [Data wrangling](Semester-3/Labs-Semester-3/Exp%202/Exp%202b) | The Automobile table, cleaned and split into inputs and target |
+| **3** | [Descriptive statistics](Semester-3/Labs-Semester-3/Lab%2003) | A student survey and a gym membership table, both synthetic |
+| **4** | [Hypothesis testing](Semester-3/Labs-Semester-3/Lab%2004) | One-sample Z-tests and t-tests, one-tailed and two-tailed |
+| **4b** | [Probability distributions](Semester-3/Labs-Semester-3/Lab%2004b) | Bernoulli, binomial, Poisson, normal and uniform |
+| **5** | [Linear regression](Semester-3/Labs-Semester-3/Lab%2005) | Weight from height (R² 0.85) and food delivery time (R² 0.77) |
+| **6** | [Logistic regression](Semester-3/Labs-Semester-3/Lab%2006) | Insurance, gender and staff retention, with gradient descent by hand |
+| **7** | [K nearest neighbours](Semester-3/Labs-Semester-3/Lab%2007) | Iris species (29 of 30 right) and handwritten digits |
+| **8** | [K-means clustering](Semester-3/Labs-Semester-3/Lab%2008) | Income groups and wine, written from scratch and checked against scikit-learn |
 
----
+| Digits, 8 by 8 pixels | Wine, clustered twice |
+|---|---|
+| ![Ten sample handwritten digits](Semester-3/Labs-Semester-3/Lab%2007/figures/digits_samples.png) | ![Wine groups: the true labels, K-means from scratch, and scikit-learn](Semester-3/Labs-Semester-3/Lab%2008/figures/wine_pca.png) |
 
-## Technologies Used
+Labs 6 to 8 also build the method by hand before using the library, so you can see that both agree.
 
-- **Python 3.x**
-- **Pandas** – tabular data handling
-- **requests** – HTTP clients for REST APIs and HTML pages
-- **BeautifulSoup** – HTML parsing for web scraping
-- **scikit-learn** – encoding, feature scaling, nearest-neighbour classification, and K-Means clustering
-- **SciPy** – Z-score outlier checks, skewness, kurtosis, and `norm` / `t` hypothesis tests
-- **Matplotlib, Seaborn** – histograms, box plots, scatter plots, heatmaps, rejection-region plots
+## Run a notebook
 
----
-
-## How to Use
+You need Python 3 and Jupyter.
 
 ```bash
 git clone https://github.com/francisreubenr-rvu/Data-Science-Labs.git
 cd Data-Science-Labs
 pip install -r requirements.txt
+jupyter notebook
 ```
 
-Open the notebooks under `Semester-3/Labs-Semester-3/` with Jupyter.
+Then open any folder under `Semester-3/Labs-Semester-3/`. The data is included, so only Lab 1 needs the internet.
 
----
+## In each lab folder
 
-## Learning Outcomes
+```text
+Ex.No.N.ipynb               the notebook, already run
+1RUA..._LabN.ipynb          the same notebook, named for submission
+Record_ExpN_....pdf         the lab record
+figures/, flowchart.png     charts and the pipeline
+README.md                   the aim, the data and the results
+```
 
-- Collect structured data from REST APIs and paginated HTML catalogues
-- Clean missing values, duplicates, and broken numeric tokens
-- Encode categoricals, review outliers, and scale features
-- Compute mean, median, variance, IQR, skewness, and kurtosis, and choose which to report
-- Run one-sample Z-tests and t-tests, pick the tail from H1, and decide from the p-value
-- Fit a linear regression on a scaled train/test split and score it with MSE, MAE, and R²
-- Fit a logistic regression for a binary label, read the sigmoid as a probability, and score it with accuracy, precision, recall, and a confusion matrix
-- Classify with K nearest neighbours, choose K from a test-accuracy sweep, and compare a from-scratch majority vote with scikit-learn
-- Cluster with K-Means, choose K from the elbow and the silhouette, and compare a from-scratch implementation with scikit-learn
-- Store collected and preprocessed records as CSV for later analysis
-- Respect `robots.txt`, terms of service, and request rate limits
+Older labs have fewer of these files.
 
----
-
-## Future Scope
-
-A later lab may use principal components as the features of a model. In Lab 08 they are only the axes of the wine plot.
+[MIT licence](LICENSE)
